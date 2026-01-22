@@ -20,7 +20,7 @@ public class JobParameterDecide implements JobExecutionDecider {
     public FlowExecutionStatus decide(JobExecution jobExecution, StepExecution stepExecution) {
         String value = jobExecution.getJobParameters().getString(key);
 
-        // key가 없으면
+        // key가 없으면 2133213
         if(StringUtils.isEmpty(value)) {
             return FlowExecutionStatus.COMPLETED;
         }
